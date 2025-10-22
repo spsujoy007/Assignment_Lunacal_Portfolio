@@ -1,8 +1,9 @@
+import HomePage from "@/Pages/Main/HomePage";
 
 export default function Home() {
   return (
     <div>
-      <h1>Hello world</h1>
+      <HomePage></HomePage>
     </div>
   );
 }
